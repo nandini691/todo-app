@@ -1,0 +1,114 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+/* Card */
+.app{
+  width:380px;
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+h1{
+  color:#444;
+  margin-bottom:15px;
+}
+
+/* Input */
+.input-box{
+  display:flex;
+  gap:8px;
+  margin-bottom:15px;
+}
+
+.input-box input{
+  flex:1;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  outline:none;
+}
+
+.input-box button{
+  padding:10px 14px;
+  border:none;
+  border-radius:8px;
+  background:linear-gradient(to right,#ff7a18,#ffb347);
+  color:white;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* Task List */
+ul{
+  list-style:none;
+  max-height:300px;
+  overflow-y:auto;
+}
+
+/* Task Item */
+li{
+  background:#f4f6fb;
+  padding:10px;
+  margin:8px 0;
+  border-radius:8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:0.2s;
+}
+
+li:hover{
+  transform:scale(1.02);
+}
+
+.completed{
+  text-decoration:line-through;
+  color:gray;
+  background:#e0e0e0;
+}
+
+/* Buttons */
+.task-btns{
+  display:flex;
+  gap:6px;
+}
+
+.check{
+  background:#4CAF50;
+  border:none;
+  color:white;
+  padding:5px 8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.delete{
+  background:#e53935;
+  border:none;
+  color:white;
+  padding:5px 8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* Footer */
+.footer{
+  margin-top:10px;
+  font-size:13px;
+  color:#666;
+}
